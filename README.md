@@ -11,6 +11,10 @@ A Windows desktop extension for [Playnite](https://playnite.link/) that brings a
 - Global statistics for unlocked achievements, completion average, perfect games, and games closest to full completion.
 - Import and export of achievement history backups.
 
+## Screenshots
+
+![Achievement list showing unlocked icons](docs/images/achievements.png)
+
 ## Requirements
 
 - Windows 10 or 11.
