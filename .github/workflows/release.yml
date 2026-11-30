@@ -1,0 +1,27 @@
+name: Build and publish extension release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v6
+
+      - name: Build Playnite extension package
+        shell: pwsh
+        run: ./scripts/Build-Release.ps1
+
+      - name: Publish GitHub release
+        uses: softprops/action-gh-release@v3
+        with:
+          files: dist/*.pext
+          generate_release_notes: true
+

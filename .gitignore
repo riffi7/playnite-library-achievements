@@ -1,0 +1,26 @@
+# Local upstream source snapshots; this repository contains the extension only.
+/Achievement-Watcher-1.6.8test/
+/Achievement-Watcher-1.6.8test.rar
+/Playnite-10.66/
+/Playnite-10.66.zip
+
+# Local game artwork and catalogs are fetched/cached by the extension and are
+# not redistributed in the public source tree.
+/LibraryAchievements/Artwork/
+/LibraryAchievements/Catalog/
+/AchievementPanel-preview.png
+
+# Generated assemblies, packages, and build output.
+/LibraryAchievements/*.dll
+/dist/
+/*.pext
+
+# Local IDE and operating-system files.
+.vs/
+.idea/
+*.user
+*.suo
+*.log
+Thumbs.db
+Desktop.ini
+

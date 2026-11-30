@@ -1,0 +1,38 @@
+name: Bug report
+description: Report a reproducible problem with the extension.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: versions
+    attributes:
+      label: Playnite and extension versions
+      placeholder: "Playnite 10.x, extension 1.7.3"
+    validations:
+      required: true
+  - type: dropdown
+    id: game-type
+    attributes:
+      label: Game type
+      options:
+        - Steam
+        - Non-Steam linked by app ID
+        - Non-Steam without app ID
+        - Not game-specific
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps and expected result
+      description: Include the steps to reproduce and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result and logs
+      description: Redact usernames, profile IDs, local paths, and any personal data. Do not attach databases, history exports, cache files, or save files.
+    validations:
+      required: true
+
