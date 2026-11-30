@@ -13,7 +13,7 @@ A Windows desktop extension for [Playnite](https://playnite.link/) that brings a
 
 ## Screenshots
 
-![Achievement list showing unlocked icons](docs/images/achievements.png)
+![Achievement list showing unlocked icons](docs/images/ach_prev.png)
 
 ## Requirements
 
